@@ -41,16 +41,16 @@ export const UsersPage = () => {
   return (
     <div className="p-6 space-y-4">
       <div className="flex justify-between items-center">
-        <h1 className="text-2xl font-bold">User Management</h1>
+        <h1 className="text-2xl dark:text-white font-bold">User Management</h1>
         <div className="flex gap-2">
           <input
             placeholder="Search users..."
-            className="border p-2 rounded"
+            className="border p-2 rounded dark:bg-gray-800 dark:text-white"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
           />
           <select 
-            className="border p-2 rounded" 
+            className="border p-2 rounded dark:bg-gray-800 dark:text-white" 
             value={statusFilter} 
             onChange={(e) => setStatusFilter(e.target.value)}
           >

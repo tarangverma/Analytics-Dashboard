@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+/*
+Source - https://stackoverflow.com/a
+Posted by rozsazoltan, modified by community. See post 'Timeline' for change history
+Retrieved 2025-11-29, License - CC BY-SA 4.0
+*/
+
+@custom-variant dark (&:where(.dark, .dark *));
